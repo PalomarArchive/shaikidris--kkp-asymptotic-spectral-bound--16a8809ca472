@@ -61,9 +61,9 @@ theorem strengthened_ordered_asymptotic {W : Type u} [Fintype W] [DecidableEq W]
         [DecidableRel G.Adj], F.Free G → M ≤ G.edgeFinset.card →
         ∃ hn : 1 < Fintype.card V,
           positiveTwoEnergy G =
-            (G.isHermitian_adjMatrix ℝ).eigenvalues₀ ⟨0, by omega⟩ ^ 2 +
+            (G.isHermitian_adjMatrix ℝ).eigenvalues₀ ⟨0, Nat.lt_trans Nat.zero_lt_one hn⟩ ^ 2 +
               (G.isHermitian_adjMatrix ℝ).eigenvalues₀ ⟨1, hn⟩ ^ 2 ∧
-          (G.isHermitian_adjMatrix ℝ).eigenvalues₀ ⟨0, by omega⟩ ^ 2 +
+          (G.isHermitian_adjMatrix ℝ).eigenvalues₀ ⟨0, Nat.lt_trans Nat.zero_lt_one hn⟩ ^ 2 +
               (G.isHermitian_adjMatrix ℝ).eigenvalues₀ ⟨1, hn⟩ ^ 2 ≤
             2 * (1 - 1 / (r : ℝ)) * (G.edgeFinset.card : ℝ) -
               (2 * (1 - 1 / (r : ℝ)) - 1) * (G.maxDegree : ℝ) +

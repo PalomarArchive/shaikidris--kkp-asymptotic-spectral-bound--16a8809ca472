@@ -68,6 +68,10 @@ import Lean.Util.CollectAxioms
 open Lean Elab Command in
 run_cmd do
   for root in #[`KKP117.strengthened_asymptotic, `KKP117.strengthened_ordered_asymptotic] do
+    let declaration ← liftCoreM <| getConstInfo root
+    for used in declaration.type.getUsedConstants do
+      if used.toString.startsWith (root.toString ++ "._proof_") then
+        throwError m!"Generated index proof {used} in compared type {root}"
     let deps ← liftCoreM root.transitivelyUsedConstants
     for name in #[`KKPAsymptotic.ordinaryHomCliqueRemoval,
         `CliqueCounting.exists_transversal_clique_counting,
