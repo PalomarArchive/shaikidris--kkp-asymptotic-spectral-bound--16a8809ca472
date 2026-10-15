@@ -68,6 +68,31 @@ def main():
             with self.assertRaises(Exception):
                 guard.exact_checkout(args.pipeline, "0" * 40)
 
+        def test_explicit_hosted_profile(self):
+            workflow = (source / ".github/workflows/rehearsal.yml").read_text()
+            profile, _ = guard.validate_execution_profile(
+                args.pipeline, "palomar-standard-v1", workflow)
+            self.assertEqual(profile["runner"]["provider"], "github-hosted")
+            self.assertEqual(profile["runner"]["label"], "ubuntu-24.04")
+            self.assertEqual(profile["limits"]["minimum_host_memory_bytes"], 14 * 1024**3)
+
+        def test_missing_or_unapproved_profile(self):
+            workflow = (source / ".github/workflows/rehearsal.yml").read_text()
+            for identifier in [None, "", "unapproved-hosted-profile"]:
+                with self.subTest(identifier=identifier), self.assertRaises(Exception):
+                    guard.validate_execution_profile(args.pipeline, identifier, workflow)
+
+        def test_stale_profile_bindings(self):
+            workflow = (source / ".github/workflows/rehearsal.yml").read_text()
+            for modified in [
+                workflow.replace("execution_profile: ${{ needs.guard.outputs.execution_profile }}",
+                    "execution_profile: palomar-namespace-16x32-v1", 1),
+                workflow.replace("runs-on: ${{ fromJSON(needs.guard.outputs.runner_labels) }}",
+                    "runs-on: ubuntu-24.04"),
+            ]:
+                with self.subTest(workflow=modified), self.assertRaises(Exception):
+                    guard.validate_execution_profile(args.pipeline, "palomar-standard-v1", modified)
+
     result = unittest.TextTestRunner(verbosity=2).run(unittest.defaultTestLoader.loadTestsFromTestCase(Cases))
     return not result.wasSuccessful()
 

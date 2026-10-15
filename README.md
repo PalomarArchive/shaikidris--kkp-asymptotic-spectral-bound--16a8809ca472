@@ -36,4 +36,9 @@ full mechanical verifier and exact Challenge renderer. Their reports are
 separate evidence; this repository makes no claim of Palomar registration or
 human expert review.
 
+The rehearsal explicitly selects the verifier's approved `palomar-standard-v1`
+profile on GitHub-hosted `ubuntu-24.04`. The pinned verifier keeps its protected
+build, Comparator, three kernels, resource limits and source audits. The guard
+binds the selected profile and runner labels before verification and rendering.
+
 See `SOURCE_PROVENANCE.md` for attribution and `RELEASE_CONTRACT.md` for scope.
