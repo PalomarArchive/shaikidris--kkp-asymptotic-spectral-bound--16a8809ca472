@@ -1,0 +1,39 @@
+# A sharp asymptotic spectral bound for forbidden subgraphs
+
+Fix a finite graph F with chromatic number r+1≥3 and put κ=1−1/r. For every
+ε>0 there is M such that every finite simple F-free graph G with m≥M satisfies
+
+\[
+F_2(A_G)\le 2\kappa m-(2\kappa-1)\Delta(G)+\varepsilon m.
+\]
+
+F₂ is the sum of the squares of the two largest positive adjacency eigenvalues,
+with absent terms padded by zero. Copies need not be induced, and G may be
+disconnected. A companion theorem proves eventual agreement with the squares
+of the first two algebraically ordered adjacency eigenvalues.
+
+The compared declarations are `KKP117.strengthened_asymptotic` and
+`KKP117.strengthened_ordered_asymptotic`. Neither assumes clique removal, a Gram
+inequality, or an asymptotic estimate. The proof establishes general clique
+removal from regularity and transversal counting, derives weighted deletion,
+uses the checked BN rank-two Gram theorem, and proves spectral hub separation
+and the uniform assembly with the sharp maximum-degree coefficient.
+
+`Challenge.lean` imports Mathlib only and displays the full spectral definition.
+`Solution.lean` supplies the proofs from the substantive local development.
+`comparator.json` selects both theorems and `KKP117.positiveTwoEnergy`.
+The two deliberate Challenge holes are outside the Solution proof cone.
+
+```sh
+lake build Challenge Solution SubmissionAudit
+lake comparator --config comparator.json
+```
+
+The project uses Lean 4.35.0-rc3 and the complete canonical Mathlib rc3 lock.
+Native builds, transitive axiom audits and exported proof checks with Lean,
+NanoDa and con-ron have passed. Public CI runs the pinned Palomar preparation,
+full mechanical verifier and exact Challenge renderer. Their reports are
+separate evidence; this repository makes no claim of Palomar registration or
+human expert review.
+
+See `SOURCE_PROVENANCE.md` for attribution and `RELEASE_CONTRACT.md` for scope.

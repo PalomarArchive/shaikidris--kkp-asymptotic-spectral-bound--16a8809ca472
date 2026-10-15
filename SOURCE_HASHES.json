@@ -1,0 +1,355 @@
+{
+  "root": "KKP117",
+  "module_count": 58,
+  "line_count": 18915,
+  "sources": [
+    {
+      "module": "AsymptoticAssembly",
+      "path": "AsymptoticAssembly.lean",
+      "sha256": "885e5eec907db2fb54b3dec564a5d731c8d4139ee61ad03aefbf512156a5ede3",
+      "lines": 323
+    },
+    {
+      "module": "AsymptoticAssemblyTransport",
+      "path": "AsymptoticAssemblyTransport.lean",
+      "sha256": "0d3dea81c8ea8d34cec08f7d7adab0bacff19e2c48d68faae7cf56a6c26bcee3",
+      "lines": 104
+    },
+    {
+      "module": "BN.Basic.Graph",
+      "path": "BN/Basic/Graph.lean",
+      "sha256": "298bbe4032c5de581080494bcdd5593299e3c9a24a0757ddcee7eb002025f1fd",
+      "lines": 100
+    },
+    {
+      "module": "BN.Basic.Inner",
+      "path": "BN/Basic/Inner.lean",
+      "sha256": "967826b3ef9229631632cddd8439a5d6fa3dab6625ceda290d693d2e788900ab",
+      "lines": 227
+    },
+    {
+      "module": "BN.Basic.Spectrum",
+      "path": "BN/Basic/Spectrum.lean",
+      "sha256": "1a6f4bf9b088ada4cefba52d83790b6aafd3558885b57b733e83bab0ab7dd561",
+      "lines": 104
+    },
+    {
+      "module": "BN.CP.Basic",
+      "path": "BN/CP/Basic.lean",
+      "sha256": "57a177958ab31b835b9b521c91264628d84232406066ec0627dca27252ad3446",
+      "lines": 122
+    },
+    {
+      "module": "BN.CP.Closed",
+      "path": "BN/CP/Closed.lean",
+      "sha256": "65744985bb0f596ee3a2eca6ccf550bf2c51555f1290366ea2757d181b4740cd",
+      "lines": 292
+    },
+    {
+      "module": "BN.Definition",
+      "path": "BN/Definition.lean",
+      "sha256": "116b2b86827696227064d096d36f6cf0915cf42d22fa7a9cb55b7fa955e370f0",
+      "lines": 52
+    },
+    {
+      "module": "BN.Kernel.Bilinear",
+      "path": "BN/Kernel/Bilinear.lean",
+      "sha256": "8aa0c1bfe4a2611b5787ab9a0a20433026fb3365978eea266b898be1d9877c10",
+      "lines": 421
+    },
+    {
+      "module": "BN.Kernel.Data",
+      "path": "BN/Kernel/Data.lean",
+      "sha256": "197f4399e3df007b8c3fc5541b002ca3479b92592b8e0119c6f578a4d846d654",
+      "lines": 239
+    },
+    {
+      "module": "BN.Kernel.Main",
+      "path": "BN/Kernel/Main.lean",
+      "sha256": "60ecf343a258eeb89021cf626aeee085f3590d6f8041f47a40310afaa5296f49",
+      "lines": 108
+    },
+    {
+      "module": "BN.Kernel.N",
+      "path": "BN/Kernel/N.lean",
+      "sha256": "b6f88faed2c64646c7ac4fa23e5bda243bc63f5d40ebc139cab6ef18b8fad81f",
+      "lines": 469
+    },
+    {
+      "module": "BN.Kernel.SM",
+      "path": "BN/Kernel/SM.lean",
+      "sha256": "706ff237f01aafe827b14071feeb28588aa3c65432071986121384e32aacb385",
+      "lines": 101
+    },
+    {
+      "module": "BN.Kernel.Signs",
+      "path": "BN/Kernel/Signs.lean",
+      "sha256": "53763233950fbddf197a314dec3172698c7b9759a684a5d3f83b4dcd608cde0c",
+      "lines": 195
+    },
+    {
+      "module": "BN.M.Basic",
+      "path": "BN/M/Basic.lean",
+      "sha256": "d098f64e0829b66fda48f42a0ee1ab44f23b460735ba75788e0f95ba7497ee32",
+      "lines": 281
+    },
+    {
+      "module": "BN.M.Config",
+      "path": "BN/M/Config.lean",
+      "sha256": "14a9391305e1e364e9a34090b65fd228e19bdad8f7afe82682967028e66f68d7",
+      "lines": 541
+    },
+    {
+      "module": "BN.M.Elim",
+      "path": "BN/M/Elim.lean",
+      "sha256": "d7580fb1d7161fe5007db2f81ce401b0647b1e51df6fa4dd3e7784e606341b23",
+      "lines": 2273
+    },
+    {
+      "module": "BN.M.GammaZero",
+      "path": "BN/M/GammaZero.lean",
+      "sha256": "be0427cc7f695607642e51fc81cb5de68cff0fdc96e25393f9cf64e338ad2138",
+      "lines": 497
+    },
+    {
+      "module": "BN.M.HalfPlane",
+      "path": "BN/M/HalfPlane.lean",
+      "sha256": "862e5453a60f3d6cdabc152374fdca6e2b5cc07328deed9827636fdb392dd26c",
+      "lines": 1243
+    },
+    {
+      "module": "BN.M.Main",
+      "path": "BN/M/Main.lean",
+      "sha256": "504c29b738fbe0e8f17d31528d413bc0ea5ea203a73c6e58d6d19e5ec9cfc06b",
+      "lines": 49
+    },
+    {
+      "module": "BN.M.Schur",
+      "path": "BN/M/Schur.lean",
+      "sha256": "3977f0103e4949e30dc82e2d8a721a95db43c64b85d206ed9cc4cdf0b63224dd",
+      "lines": 2719
+    },
+    {
+      "module": "BN.MS.Basic",
+      "path": "BN/MS/Basic.lean",
+      "sha256": "752d669739cb93786e17e7bcc2f768feee7e8d55fba41aa127856ee121df906b",
+      "lines": 485
+    },
+    {
+      "module": "BN.Spectral.Gram",
+      "path": "BN/Spectral/Gram.lean",
+      "sha256": "642c0f5f572ff4f63e79277d9cc22c7a18573265eb449a7ad10c043e11c1b951",
+      "lines": 625
+    },
+    {
+      "module": "BN.Spectral.Interlace",
+      "path": "BN/Spectral/Interlace.lean",
+      "sha256": "b28c9cd117421ec42c8d05c562370b243e18fd13a9a4e3b05b8b2537e9cf7eba",
+      "lines": 354
+    },
+    {
+      "module": "BN.Spectral.Perron",
+      "path": "BN/Spectral/Perron.lean",
+      "sha256": "fa8f2dfb949c60c7c38a86632d4725065258c1d21cd63b78162fb019cb729599",
+      "lines": 166
+    },
+    {
+      "module": "BN.Spectral.Weighted",
+      "path": "BN/Spectral/Weighted.lean",
+      "sha256": "d2ea43682254d9bb5f44b9779eb0cf723808812671102ab03bed7c71f9d9114b",
+      "lines": 605
+    },
+    {
+      "module": "BN.TN.Basic",
+      "path": "BN/TN/Basic.lean",
+      "sha256": "09ff7835ca6b67386d0fb2bff99d5076e424755bc4ac5e720a956e838964455c",
+      "lines": 277
+    },
+    {
+      "module": "BN.TN.Convex",
+      "path": "BN/TN/Convex.lean",
+      "sha256": "ce00717a34eb4203448e1e7e9857f6912d9c213103501c8c206b87004c5d09ea",
+      "lines": 212
+    },
+    {
+      "module": "BN.TN.Truncated",
+      "path": "BN/TN/Truncated.lean",
+      "sha256": "8f241a4b65427db1b66a3fdc66f1a55c2e1faa3ea7ec0c268cbdde4706d4293c",
+      "lines": 1557
+    },
+    {
+      "module": "BipartiteEnergy",
+      "path": "BipartiteEnergy.lean",
+      "sha256": "c726aecced417d5a6c1e7accc49d449b50459a8d6963e679fc8057a9c53a0df3",
+      "lines": 107
+    },
+    {
+      "module": "BlockOperatorNorm",
+      "path": "BlockOperatorNorm.lean",
+      "sha256": "7f20ce8aeeb2e9160df944bad2f6288d2a579d15d103adb655bdf0a6bff6fa49",
+      "lines": 149
+    },
+    {
+      "module": "CliqueCounting",
+      "path": "CliqueCounting.lean",
+      "sha256": "f03580cd575f3dedf30ef7f6d930b8f432a4d71e27c5171e849c7f349ef41352",
+      "lines": 268
+    },
+    {
+      "module": "CliqueRemoval",
+      "path": "CliqueRemoval.lean",
+      "sha256": "7167aa4c6e746e5690d193a8fe2adba85d6bcd0f09a3857af41ab0c64e5dde55",
+      "lines": 282
+    },
+    {
+      "module": "CliqueRemovalInterface",
+      "path": "CliqueRemovalInterface.lean",
+      "sha256": "510f4fef533d9aef61332f8cab58f5b7069eebed4a0a24e239607196065d7f77",
+      "lines": 30
+    },
+    {
+      "module": "GramEstimates",
+      "path": "GramEstimates.lean",
+      "sha256": "e1d66167f6f8a292cc4fe17d040eaf07249770191be1506d106a7761f98da718",
+      "lines": 82
+    },
+    {
+      "module": "GramInput",
+      "path": "GramInput.lean",
+      "sha256": "f50c61b4695f3d44828402d0d74c46d7e0dcb412558c40e907bd82fee75c355f",
+      "lines": 27
+    },
+    {
+      "module": "GraphHubSeparation",
+      "path": "GraphHubSeparation.lean",
+      "sha256": "9e16486ee0869eddc36ff40a21192a06713b8bf8955613137395239063197559",
+      "lines": 319
+    },
+    {
+      "module": "GraphHubSeparationProducer",
+      "path": "GraphHubSeparationProducer.lean",
+      "sha256": "d89f0cfc5bbac5a8f370020144b6a83d0a2adc56b090e247f83ecdcd6e10ba6d",
+      "lines": 88
+    },
+    {
+      "module": "HomBlowup",
+      "path": "HomBlowup.lean",
+      "sha256": "6e392da649dd536a794ac762a3f7a93db486ec53b5d8dcf0f6d8bc5c13da68ac",
+      "lines": 220
+    },
+    {
+      "module": "HomCloning",
+      "path": "HomCloning.lean",
+      "sha256": "85c75424760fe02c66fb352b3bd43e97fb16add18d7651996bf5eb0beafad85a",
+      "lines": 167
+    },
+    {
+      "module": "HomDensity",
+      "path": "HomDensity.lean",
+      "sha256": "37b049b25fb080f8973357a30553ed32976d11e8f119d26571b5a090e58b0631",
+      "lines": 169
+    },
+    {
+      "module": "HomPushforward",
+      "path": "HomPushforward.lean",
+      "sha256": "1130d3fb9bd67e68b5f94c9fd2e9f04c8729049b19460a2104e6879cac2ee650",
+      "lines": 117
+    },
+    {
+      "module": "HomRestriction",
+      "path": "HomRestriction.lean",
+      "sha256": "5a54304e57fdd4fd35d4825741424d937d39253cc1ed8a94755b8d3e44ce12f2",
+      "lines": 107
+    },
+    {
+      "module": "HubSelection",
+      "path": "HubSelection.lean",
+      "sha256": "04eac684c58a36f8ff299efd5af6a1ac5a347ab3e3affdb58d6b1adc9dce74e2",
+      "lines": 221
+    },
+    {
+      "module": "KKP117",
+      "path": "KKP117.lean",
+      "sha256": "a9305b7718033450ef457979556cf26b508b85783eed6e33937b9d66bdcd30d2",
+      "lines": 81
+    },
+    {
+      "module": "LowDegreeTransfer",
+      "path": "LowDegreeTransfer.lean",
+      "sha256": "72da5dd49526512afa63a9ce0cfedde3982c64ef50a431cd731e0d7d510aafc1",
+      "lines": 99
+    },
+    {
+      "module": "OrderedAgreement",
+      "path": "OrderedAgreement.lean",
+      "sha256": "65bb5167ac12eea91965aad0236d2b4cbeb20e987a90147b1392a9195ac26054",
+      "lines": 70
+    },
+    {
+      "module": "OrthogonalCompression",
+      "path": "OrthogonalCompression.lean",
+      "sha256": "801707916f77839d05d37c40f01692146641bf172adaaff0737cf5a6750e888f",
+      "lines": 115
+    },
+    {
+      "module": "OrthogonalSplitting",
+      "path": "OrthogonalSplitting.lean",
+      "sha256": "926ce94c03b48b424b9c7ab2d08f1ed3899ee0a3dcd9305a2a346b87be9db4fa",
+      "lines": 100
+    },
+    {
+      "module": "PositiveTwoLift",
+      "path": "PositiveTwoLift.lean",
+      "sha256": "abf38900da5897b99d6cf0267a182c662da35e4c677446f44d11af9324b34f37",
+      "lines": 65
+    },
+    {
+      "module": "SingularTruncation",
+      "path": "SingularTruncation.lean",
+      "sha256": "0c78294c7fc3c1eabe6e6d8a7a56c1ba4185cd12a50b3dec80dc2befd9a88bba",
+      "lines": 285
+    },
+    {
+      "module": "SpectralLift",
+      "path": "SpectralLift.lean",
+      "sha256": "a56a74798e3cded6f218cec0e4ea870a5cd6a4d24de6966953db7eabd766083d",
+      "lines": 229
+    },
+    {
+      "module": "SpectralPerturbation",
+      "path": "SpectralPerturbation.lean",
+      "sha256": "613d9c42bc68a78d13fc3ea4dad8a3c08f86f1d06b834b609859a25b1680903c",
+      "lines": 128
+    },
+    {
+      "module": "WeightedApproximation",
+      "path": "WeightedApproximation.lean",
+      "sha256": "3223d5b179ed43c6bb510daf7df4df953c7ed8fe135a4e3334b0357040700b33",
+      "lines": 133
+    },
+    {
+      "module": "WeightedDeletionProducer",
+      "path": "WeightedDeletionProducer.lean",
+      "sha256": "600d14c1b4d65e12cdbf5ac00665b78d0ce21665e3e63802159f7a49dbad4dbb",
+      "lines": 126
+    },
+    {
+      "module": "WeightedGramTransfer",
+      "path": "WeightedGramTransfer.lean",
+      "sha256": "724018677e47c5fd698e75a9ef1509cc7760d165963d24a53f622d0fc7fdc15f",
+      "lines": 115
+    },
+    {
+      "module": "WeightedRemoval",
+      "path": "WeightedRemoval.lean",
+      "sha256": "a88224f661c18f804932e626f6ee2091cc5c499590365320cccad16c13e5c8e4",
+      "lines": 48
+    },
+    {
+      "module": "WeightedSelection",
+      "path": "WeightedSelection.lean",
+      "sha256": "00b64c93d2848085bbafeefcafdf5d59534d689bf7fc8ae5c9564369e9417cba",
+      "lines": 227
+    }
+  ]
+}

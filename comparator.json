@@ -1,0 +1,10 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "KKP117.strengthened_asymptotic",
+    "KKP117.strengthened_ordered_asymptotic"
+  ],
+  "definition_names": ["KKP117.positiveTwoEnergy"],
+  "permitted_axioms": ["propext", "Quot.sound", "Classical.choice"]
+}

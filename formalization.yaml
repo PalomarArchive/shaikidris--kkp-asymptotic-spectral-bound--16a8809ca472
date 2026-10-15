@@ -1,0 +1,86 @@
+version: v0.4
+project:
+  name: A sharp asymptotic spectral bound for forbidden subgraphs
+  description: >-
+    For every fixed finite graph F of chromatic number r+1 at least three and
+    every positive epsilon, there is an edge threshold M such that every
+    finite simple F-free graph G with m at least M satisfies
+    F2(A_G) <= 2(1-1/r)m - (2(1-1/r)-1)Delta(G) + epsilon m.
+    F2 is the sum of the squares of the two largest positive adjacency
+    eigenvalues with missing terms padded by zero. The graphs may be
+    disconnected. A companion theorem establishes agreement with the two
+    largest ordered eigenvalue squares in the same eventual range. The proof
+    checks ordinary clique removal through regularity and clique counting,
+    derives weighted deletion, reuses the proved BN rank-two Gram inequality,
+    and supplies the spectral lift, hub separation and uniform assembly.
+  authors: [Idris Ali Shaik]
+  responsible_maintainers: [Idris Ali Shaik]
+  license: Apache-2.0
+sources:
+  - title: Localization of spectral Turán-type theorems
+    type: paper
+    id: arXiv:2512.01409v2
+    location: https://arxiv.org/html/2512.01409v2
+    relationship: independently-proves
+    note: >-
+      Conjecture 1.17. The selected theorem strengthens the asymptotic
+      forbidden-subgraph bound by the displayed maximum-degree penalty and
+      includes all finite graphs without a connectedness assumption.
+  - title: The Bollobás–Nikiforov inequality for nonnegative edge weights
+    type: other
+    location: https://github.com/ShengtongZhang-alt/BN/tree/5f4741254398424b730c9a893220a51e1cd829c5
+    relationship: adapts
+    contributors:
+      - name: Shengtong Zhang
+        role: Author of the reused BN Lean proof source.
+    note: >-
+      The authoritative substantive source for the reused BN proof components
+      is ShengtongZhang-alt/BN at 5f4741254398424b730c9a893220a51e1cd829c5.
+      Substantive extracted BN proof modules at that exact source revision,
+      ported and extended for the selected toolchain. The proof uses the
+      checked rank-two Gram theorem; no BN statement is assumed as an axiom.
+      Source copyright and Apache-2.0 notices are retained.
+  - title: Mathlib regularity and triangle-removal infrastructure
+    type: other
+    location: https://github.com/leanprover-community/mathlib4/tree/c55e6e786f49471c72fbddbec5415808896aec1e/Mathlib/Combinatorics/SimpleGraph/Regularity
+    relationship: adapts
+    contributors:
+      - name: Yaël Dillies
+        role: Author of reused regularity and removal infrastructure.
+      - name: Bhavik Mehta
+        role: Author of reused regularity and removal infrastructure.
+    note: >-
+      The local general clique-removal proof uses Mathlib regularity and
+      a checked transversal clique-counting induction. Its partition and
+      deleted-edge estimates adapt the corresponding triangle-removal
+      arguments, with attribution retained in the copied source.
+classification:
+  arxiv: [math.CO]
+  msc2020: [05C50, 05C35]
+status:
+  scope: The two unconditional asymptotic theorems selected by comparator.json.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: []
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6 Codex]
+      framework: Codex
+      tool_setup: Local Lean formalization, compatibility port, native builds and transitive trust audits.
+  notes: >-
+    AI-assisted formalization and package extraction. The Solution proof cone
+    contains no sorry, native_decide, or custom axiom. Challenge has two
+    deliberate Comparator theorem holes and a fully specified compared
+    spectral definition. Only the three standard Lean axioms are permitted.
+review:
+  status: Agent-reviewed; native build and audit evidence are recorded locally; human expert review not performed.
+  reviewers: []
+fidelity:
+  divergences: >-
+    The selected result retains the sharp maximum-degree penalty and is
+    uniform over arbitrary finite target types. It includes disconnected
+    graphs. The padded positive-eigenvalue statistic is defined explicitly,
+    and its agreement with the original ordered formulation is proved for
+    sufficiently many edges. No explicit effective threshold, sharpness
+    example, Conjecture 1.15 or Conjecture 1.16 is selected.
