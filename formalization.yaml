@@ -17,43 +17,46 @@ project:
   responsible_maintainers: [Idris Ali Shaik]
   license: Apache-2.0
 sources:
+  - title: Asymptotic rank two spectral bounds and a color critical counterexample
+    type: other
+    location: https://chatgpt.com/space/page_53853a02ae28819196935cd71f513605
+    relationship: formalizes
+    note: >-
+      Private informal manuscript supplied as the mathematical source for this
+      formalization. The section "The uniform asymptotic theorem" and its proof
+      through "Completion and uniformity" give the strengthened uniform bound
+      with the maximum-degree penalty, including disconnected graphs and
+      eventual agreement with the ordered-eigenvalue formulation. The source
+      is not publicly accessible and cannot be independently confirmed from
+      this repository. No novelty or priority claim is made.
   - title: Localization of spectral Turán-type theorems
     type: paper
     id: arXiv:2512.01409v2
     location: https://arxiv.org/html/2512.01409v2
-    relationship: independently-proves
+    relationship: background
     note: >-
-      Conjecture 1.17. The selected theorem strengthens the asymptotic
+      Conjecture 1.17. The selected theorem strengthens its asymptotic
       forbidden-subgraph bound by the displayed maximum-degree penalty and
       includes all finite graphs without a connectedness assumption.
-  - title: The Bollobás–Nikiforov inequality for nonnegative edge weights
-    type: other
-    location: https://github.com/ShengtongZhang-alt/BN/tree/5f4741254398424b730c9a893220a51e1cd829c5
+related_formalizations:
+  - id: https://github.com/ShengtongZhang-alt/BN/tree/5f4741254398424b730c9a893220a51e1cd829c5
     relationship: adapts
-    contributors:
-      - name: Shengtong Zhang
-        role: Author of the reused BN Lean proof source.
     note: >-
       The authoritative substantive source for the reused BN proof components
       is ShengtongZhang-alt/BN at 5f4741254398424b730c9a893220a51e1cd829c5.
-      Substantive extracted BN proof modules at that exact source revision,
-      ported and extended for the selected toolchain. The proof uses the
-      checked rank-two Gram theorem; no BN statement is assumed as an axiom.
-      Source copyright and Apache-2.0 notices are retained.
-  - title: Mathlib regularity and triangle-removal infrastructure
-    type: other
-    location: https://github.com/leanprover-community/mathlib4/tree/c55e6e786f49471c72fbddbec5415808896aec1e/Mathlib/Combinatorics/SimpleGraph/Regularity
+      Shengtong Zhang's spectral modules supply the checked rank-two Gram
+      theorem. The modules are ported and
+      extended for the selected toolchain, with authorship, copyright and
+      Apache-2.0 notices retained. This is reused proof support, not an earlier
+      presentation of the selected asymptotic theorem.
+  - id: https://github.com/leanprover-community/mathlib4/tree/c55e6e786f49471c72fbddbec5415808896aec1e/Mathlib/Combinatorics/SimpleGraph/Regularity
     relationship: adapts
-    contributors:
-      - name: Yaël Dillies
-        role: Author of reused regularity and removal infrastructure.
-      - name: Bhavik Mehta
-        role: Author of reused regularity and removal infrastructure.
     note: >-
-      The local general clique-removal proof uses Mathlib regularity and
-      a checked transversal clique-counting induction. Its partition and
-      deleted-edge estimates adapt the corresponding triangle-removal
-      arguments, with attribution retained in the copied source.
+      The general clique-removal proof uses Mathlib regularity and a checked
+      transversal clique-counting induction. Its partition and deleted-edge
+      estimates adapt the triangle-removal infrastructure of Yaël Dillies and
+      Bhavik Mehta at the pinned Mathlib revision, with source attribution
+      retained. This is supporting Lean infrastructure.
 classification:
   arxiv: [math.CO]
   msc2020: [05C50, 05C35]
@@ -74,7 +77,12 @@ automation:
     deliberate Comparator theorem holes and a fully specified compared
     spectral definition. Only the three standard Lean axioms are permitted.
 review:
-  status: Agent-reviewed; native build and audit evidence are recorded locally; human expert review not performed.
+  status: Mechanically rehearsed; human expert review not performed.
+  notes: >-
+    The full mechanical rehearsal and exact Challenge rendering passed for
+    909bc916bbd57b19bf96e8b34ce3917c8fcba68a in run 38731867570
+    (https://github.com/shaikidris/kkp-asymptotic-spectral-bound/actions/runs/38731867570).
+    Mechanical checking is distinct from editorial clearance and registration.
   reviewers: []
 fidelity:
   divergences: >-

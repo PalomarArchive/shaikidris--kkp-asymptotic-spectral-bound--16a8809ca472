@@ -20,7 +20,7 @@ uses the checked BN rank-two Gram theorem, and proves spectral hub separation
 and the uniform assembly with the sharp maximum-degree coefficient.
 
 `Challenge.lean` imports Mathlib only and displays the full spectral definition.
-`Solution.lean` supplies the proofs from the substantive local development.
+`Solution.lean` supplies the proofs from the development in this repository.
 `comparator.json` selects both theorems and `KKP117.positiveTwoEnergy`.
 The two deliberate Challenge holes are outside the Solution proof cone.
 
@@ -40,5 +40,13 @@ The rehearsal explicitly selects the verifier's approved `palomar-standard-v1`
 profile on GitHub-hosted `ubuntu-24.04`. The pinned verifier keeps its protected
 build, Comparator, three kernels, resource limits and source audits. The guard
 binds the selected profile and runner labels before verification and rendering.
+
+The mathematical source is the section "The uniform asymptotic theorem" in the
+private manuscript
+[*Asymptotic rank two spectral bounds and a color critical counterexample*](https://chatgpt.com/space/page_53853a02ae28819196935cd71f513605),
+supplied as the informal proof source for the Lean development. This private
+source cannot be independently confirmed from the repository. The KKP paper
+poses the conjecture; the reused BN and Mathlib developments supply supporting
+Lean results. No novelty or priority claim is made.
 
 See `SOURCE_PROVENANCE.md` for attribution and `RELEASE_CONTRACT.md` for scope.
