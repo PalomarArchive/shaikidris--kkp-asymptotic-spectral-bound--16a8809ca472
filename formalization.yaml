@@ -9,8 +9,11 @@ project:
     F2 is the sum of the squares of the two largest positive adjacency
     eigenvalues with missing terms padded by zero. The graphs may be
     disconnected. A companion theorem establishes agreement with the two
-    largest ordered eigenvalue squares in the same eventual range. The proof
-    checks ordinary clique removal through regularity and clique counting,
+    largest ordered eigenvalue squares in the same eventual range. Enough
+    edges force an F-free graph to be noncomplete; BN nonedge interlacing
+    gives a nonnegative second ordered eigenvalue, so its positive-two energy
+    equals the first two ordered eigenvalue squares. The proof checks ordinary
+    clique removal through regularity and clique counting,
     derives weighted deletion, reuses the proved BN rank-two Gram inequality,
     and supplies the spectral lift, hub separation and uniform assembly.
   authors: [Idris Ali Shaik]
@@ -45,7 +48,8 @@ related_formalizations:
       The authoritative substantive source for the reused BN proof components
       is ShengtongZhang-alt/BN at 5f4741254398424b730c9a893220a51e1cd829c5.
       Shengtong Zhang's spectral modules supply the checked rank-two Gram
-      theorem. The modules are ported and
+      theorem and the nonedge-interlacing result used for ordered-eigenvalue
+      agreement. The modules are ported and
       extended for the selected toolchain, with authorship, copyright and
       Apache-2.0 notices retained. This is reused proof support, not an earlier
       presentation of the selected asymptotic theorem.

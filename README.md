@@ -12,6 +12,15 @@ with absent terms padded by zero. Copies need not be induced, and G may be
 disconnected. A companion theorem proves eventual agreement with the squares
 of the first two algebraically ordered adjacency eigenvalues.
 
+For this agreement, take the edge threshold above `choose (card F) 2`. An
+F-free complete graph has fewer than `card F` vertices, so this threshold
+forces G to be noncomplete and guarantees at least two vertices. A nonedge
+gives a zero 2×2 principal adjacency submatrix. The imported BN nonedge
+interlacing theorem `BN.lambda2_nonneg` then gives λ₂(G)≥0. Since λ₁(G)≥λ₂(G),
+both positive parts can be removed, and F₂(A_G)=λ₁(G)²+λ₂(G)². The proof in
+`OrderedAgreement.lean` uses this equality to transfer the uniform asymptotic
+bound to the ordered formulation.
+
 The compared declarations are `KKP117.strengthened_asymptotic` and
 `KKP117.strengthened_ordered_asymptotic`. Neither assumes clique removal, a Gram
 inequality, or an asymptotic estimate. The proof establishes general clique
