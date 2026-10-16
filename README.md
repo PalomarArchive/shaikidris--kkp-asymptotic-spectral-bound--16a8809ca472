@@ -33,6 +33,17 @@ and the uniform assembly with the sharp maximum-degree coefficient.
 `comparator.json` selects both theorems and `KKP117.positiveTwoEnergy`.
 The two deliberate Challenge holes are outside the Solution proof cone.
 
+The statement uses these definitions from the Mathlib revision pinned in
+`lake-manifest.json`:
+
+| Symbol | Pinned definition source |
+|---|---|
+| `eigenvalues₀` | [Hermitian eigenvalues and decreasing order](https://github.com/leanprover-community/mathlib4/blob/c55e6e786f49471c72fbddbec5415808896aec1e/Mathlib/Analysis/Matrix/Spectrum.lean#L58-L64) |
+| `F.Free G` | [Absence of a copy](https://github.com/leanprover-community/mathlib4/blob/c55e6e786f49471c72fbddbec5415808896aec1e/Mathlib/Combinatorics/SimpleGraph/Copy.lean#L371-L372), with [copies defined as injective homomorphisms](https://github.com/leanprover-community/mathlib4/blob/c55e6e786f49471c72fbddbec5415808896aec1e/Mathlib/Combinatorics/SimpleGraph/Copy.lean#L83-L87) |
+| `chromaticNumber` | [Minimum number of colors](https://github.com/leanprover-community/mathlib4/blob/c55e6e786f49471c72fbddbec5415808896aec1e/Mathlib/Combinatorics/SimpleGraph/Coloring/Vertex.lean#L208-L212) |
+| `edgeFinset` | [Finite set of unordered edges](https://github.com/leanprover-community/mathlib4/blob/c55e6e786f49471c72fbddbec5415808896aec1e/Mathlib/Combinatorics/SimpleGraph/Finite.lean#L58-L64) |
+| `maxDegree` | [Maximum vertex degree, zero for the empty graph](https://github.com/leanprover-community/mathlib4/blob/c55e6e786f49471c72fbddbec5415808896aec1e/Mathlib/Combinatorics/SimpleGraph/Finite.lean#L493-L497) |
+
 ```sh
 lake build Challenge Solution SubmissionAudit
 lake comparator --config comparator.json
