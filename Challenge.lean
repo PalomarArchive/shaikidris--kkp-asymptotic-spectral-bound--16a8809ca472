@@ -14,6 +14,9 @@ F₂(A_G)≤2κe(G)−(2κ−1)Δ(G)+εe(G). Here F₂ is the sum of the squares
 two largest positive adjacency eigenvalues, with missing terms padded by zero.
 The graphs need not be connected. The second theorem identifies this statistic
 with the original two ordered eigenvalue squares in the same eventual range.
+
+The imported Mathlib notions are reproduced verbatim, with pinned source
+locations and attribution, in `MATHLIB_DEFINITIONS.md` at the repository root.
 -/
 
 namespace KKP117

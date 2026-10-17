@@ -33,8 +33,10 @@ and the uniform assembly with the sharp maximum-degree coefficient.
 `comparator.json` selects both theorems and `KKP117.positiveTwoEnergy`.
 The two deliberate Challenge holes are outside the Solution proof cone.
 
-The statement uses these definitions from the Mathlib revision pinned in
-`lake-manifest.json`:
+[Mathlib definition excerpts](MATHLIB_DEFINITIONS.md) reproduce the imported
+notions used in the statements, with immediate definitions, exact source
+locations and attribution. The source links below use the Mathlib revision
+pinned in `lake-manifest.json`:
 
 | Symbol | Pinned definition source |
 |---|---|
